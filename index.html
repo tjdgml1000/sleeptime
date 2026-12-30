@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>슬립타임 — 수면주기 계산기 (기상·취침 시간)</title>
+  <meta name="description" content="90분 수면주기와 입면 15분으로 &quot;지금 자면 몇 시에 일어나는지&quot;, &quot;이 시간에 일어나려면 몇 시에 자야 하는지&quot;를 계산해 주는 무료 수면 계산기. 결과를 캘린더(.ics)로 저장하세요.">
+  <meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="SleepTime">
+
+  <link rel="canonical" href="https://tjdgml1000.github.io/sleeptime/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SleepTime">
+  <meta property="og:title" content="슬립타임 — 수면주기 계산기 (기상·취침 시간)">
+  <meta property="og:description" content="90분 수면주기와 입면 15분으로 취침·기상 시간을 3가지로 추천. 결과를 캘린더(.ics)로 저장하세요.">
+  <meta property="og:url" content="https://tjdgml1000.github.io/sleeptime/">
+  <meta property="og:image" content="https://tjdgml1000.github.io/sleeptime/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SleepTime 슬립타임 — 90분 수면주기 계산기">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="슬립타임 — 수면주기 계산기 (기상·취침 시간)">
+  <meta name="twitter:description" content="90분 수면주기와 입면 15분으로 취침·기상 시간을 3가지로 추천. 캘린더(.ics) 저장.">
+  <meta name="twitter:image" content="https://tjdgml1000.github.io/sleeptime/og-image.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- 구조화 데이터: WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "슬립타임 (SleepTime)",
+    "alternateName": "SleepTime — 90분 수면주기 계산기",
+    "url": "https://tjdgml1000.github.io/sleeptime/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["ko", "en"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "description": "90분 수면주기(입면 15분 포함)로 지금 잠들면 일어날 시간과, 목표 기상 시간에 맞는 취침 시간을 3가지로 계산하고 캘린더(.ics)로 저장하는 무료 도구.",
+    "featureList": [
+      "지금 잠들면 추천 기상 시간 4·5·6주기",
+      "기상 시간 입력 시 추천 취침 시간 6·5·4주기",
+      "캘린더(.ics) 파일 저장",
+      "한국어 / English 자동 전환"
+    ]
+  }
+  </script>
+
+  <!-- 구조화 데이터: FAQPage (기본 언어: 한국어) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "수면주기 계산은 어떻게 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "보통 잠드는 데 15분가량 걸리고 수면은 약 90분 주기로 반복된다고 알려져 있습니다. 그래서 지금 시각에 입면 15분을 더한 뒤 90분×4·5·6주기를 더해 기상 시간을 구하고, 목표 기상 시간에서 같은 시간을 빼서 취침 시간을 구합니다. 개인차가 있어 실제와 다를 수 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "몇 주기가 가장 좋나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "성인은 보통 7~9시간 수면이 권장됩니다. 이 도구는 5주기(수면 7시간 30분)를 추천으로 표시하지만 6주기(수면 9시간)도 권장 범위 안에 들어갑니다. 생활 패턴과 필요한 수면 시간에 따라 고르세요." }
+      },
+      {
+        "@type": "Question",
+        "name": "캘린더(.ics) 파일은 어떻게 쓰나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "추천 시간 카드를 탭하면 .ics 파일이 내려받아집니다. 아이폰은 파일 앱에서 열어 캘린더에 추가하고, 안드로이드는 구글 캘린더 앱으로 열면 일정이 추가됩니다. 일정은 취침에서 기상까지의 블록으로 저장되며 잘 시간 15분 전 알림과 기상 시각 알림이 들어 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "입력한 정보가 서버로 전송되나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "아니요. 모든 계산과 파일 생성은 브라우저 안에서 처리되며 서버나 외부 API로 보내는 데이터가 없습니다. 언어와 24시간제 설정만 브라우저 저장소(localStorage)에 남습니다." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="SleepTime">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.4 14.2A8.6 8.6 0 1 1 9.8 3.6a7 7 0 0 0 10.6 10.6Z"></path>
+          <circle cx="16.8" cy="6.2" r="1.1"></circle>
+        </svg>
+        <span class="brand-name" data-i18n="brand">슬립타임</span>
+      </a>
+      <div class="top-controls">
+        <div class="seg seg--mini" role="group" aria-label="시간 표시 형식 (24시간제 / 12시간제)" data-i18n-aria="fmtAria">
+          <button type="button" class="seg-btn" id="fmt24" aria-pressed="true">24h</button>
+          <button type="button" class="seg-btn" id="fmt12" aria-pressed="false">12h</button>
+        </div>
+        <button type="button" class="pill-btn" id="langToggle" aria-label="영어로 보기">EN</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="clock" aria-label="현재 시각">
+        <p class="clock-label">
+          <span data-i18n="nowLabel">지금 시각</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span id="nowDate">12월 30일 수요일</span>
+        </p>
+        <p class="clock-time" id="nowTime">--:--</p>
+      </section>
+
+      <div class="tabs" role="tablist" aria-label="계산 방식" data-i18n-aria="tabsAria">
+        <button type="button" class="tab" id="tabNow" role="tab" aria-selected="true" aria-controls="panelNow">
+          <span class="tab-ico" aria-hidden="true">🌙</span>
+          <span data-i18n="tabNow">지금 잠들면</span>
+        </button>
+        <button type="button" class="tab" id="tabWake" role="tab" aria-selected="false" aria-controls="panelWake" tabindex="-1">
+          <span class="tab-ico" aria-hidden="true">⏰</span>
+          <span data-i18n="tabWake">이때 일어나려면</span>
+        </button>
+      </div>
+
+      <!-- Mode A: 지금 잠들면 -->
+      <section class="panel" id="panelNow" role="tabpanel" aria-labelledby="tabNow">
+        <p class="lead" data-i18n="nowLead">지금 잠들면, 입면 15분을 포함해 이 시간에 일어나요.</p>
+        <div class="cards" id="wakeCards"></div>
+        <p class="hint" data-i18n="tapHint">카드를 탭하면 캘린더(.ics) 파일로 바로 저장됩니다.</p>
+        <p class="guideline" data-i18n="guideline">성인 권장 수면 7~9시간(일반 가이드)을 기준으로 5주기(수면 7시간 30분)를 추천으로 표시합니다.</p>
+        <button type="button" class="btn-primary" id="recalcNow">
+          <span class="btn-primary-main" data-i18n="btnNow">지금 바로 자면?</span>
+          <span class="btn-primary-sub" data-i18n="btnNowHint">지금 시각으로 다시 계산</span>
+        </button>
+      </section>
+
+      <!-- Mode B: 이때 일어나려면 -->
+      <section class="panel" id="panelWake" role="tabpanel" aria-labelledby="tabWake" hidden>
+        <div class="field">
+          <label class="field-label" for="wakeInput" data-i18n="wakeTimeLabel">기상 시간</label>
+          <input type="time" class="time-input" id="wakeInput" value="07:00" step="60" autocomplete="off">
+        </div>
+        <div class="quick" role="group" aria-labelledby="quickLabel">
+          <span class="quick-label" id="quickLabel" data-i18n="quickLabel">빠른 선택</span>
+          <button type="button" class="chip" data-quick="06:00" aria-pressed="false">06:00</button>
+          <button type="button" class="chip" data-quick="07:00" aria-pressed="true">07:00</button>
+          <button type="button" class="chip" data-quick="08:00" aria-pressed="false">08:00</button>
+        </div>
+        <p class="lead" data-i18n="wakeLead">이 시간에 일어나려면, 아래 시간에 잠드세요.</p>
+        <div class="cards" id="bedCards"></div>
+        <p class="hint" data-i18n="tapHint">카드를 탭하면 캘린더(.ics) 파일로 바로 저장됩니다.</p>
+        <p class="guideline" data-i18n="guideline">성인 권장 수면 7~9시간(일반 가이드)을 기준으로 5주기(수면 7시간 30분)를 추천으로 표시합니다.</p>
+      </section>
+
+      <section class="faq" aria-labelledby="faqTitle">
+        <h2 class="faq-title" id="faqTitle" data-i18n="faqTitle">자주 묻는 질문</h2>
+
+        <details class="faq-item">
+          <summary><span data-i18n="q1">수면주기 계산은 어떻게 하나요?</span></summary>
+          <p data-i18n="a1">보통 잠드는 데 15분가량 걸리고 수면은 약 90분 주기로 반복된다고 알려져 있습니다. 그래서 "지금 잠들면"은 지금 시각에 입면 15분을 더한 뒤 90분×4·5·6주기를 더해 기상 시간을 구하고, "이때 일어나려면"은 기상 시간에서 같은 시간을 빼서 취침 시간을 구합니다. 개인차가 있어 실제와 다를 수 있습니다.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary><span data-i18n="q2">몇 주기가 가장 좋나요?</span></summary>
+          <p data-i18n="a2">성인은 보통 7~9시간 수면이 권장됩니다. 이 도구는 5주기(수면 7시간 30분)를 "추천"으로 표시하지만 6주기(수면 9시간)도 권장 범위 안에 들어갑니다. 생활 패턴과 필요한 수면 시간에 따라 4·5·6주기 중에서 고르세요.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary><span data-i18n="q3">캘린더(.ics) 파일은 어떻게 쓰나요?</span></summary>
+          <p data-i18n="a3">추천 시간 카드를 탭하면 .ics 파일이 바로 내려받아집니다. 아이폰은 "파일" 앱에서 열어 캘린더에 추가하고, 안드로이드는 구글 캘린더 앱으로 열면 일정이 추가됩니다. 일정은 "취침 → 기상" 블록으로 저장되며, 잘 시간 15분 전 알림(이미 지난 시각이면 생략)과 기상 시각 알림이 들어 있습니다.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary><span data-i18n="q4">입력한 정보가 서버로 전송되나요?</span></summary>
+          <p data-i18n="a4">아니요. 모든 계산과 파일 생성은 지금 보고 있는 브라우저 안에서 처리되며 서버·외부 API로 보내는 데이터가 없습니다. 언어와 24시간제 설정만 이 브라우저(localStorage)에 남습니다.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-note footer-note--warn" data-i18n="disclaimer">비의료 참고용 · 90분 주기와 입면 15분은 평균적인 참고값이며 개인차가 있습니다. 이 도구는 일반 정보용이며 진단·치료 등 의료적 조언이 아닙니다. 수면 문제가 지속되면 전문가와 상담하세요.</p>
+      <p class="footer-note" data-i18n="localNotice">외부 게시·광고·제휴 없음 · 입력값은 서버로 전송되지 않습니다.</p>
+      <p class="footer-copy">© 2026 SleepTime · <span lang="ko">슬립타임</span></p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">
+      이 계산기는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 켜고 다시 열어 주세요.<br>
+      This calculator needs JavaScript. Please enable JavaScript and reload.
+    </p>
+  </noscript>
+
+  <script src="sleeptime.js"></script>
+  <script src="ics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

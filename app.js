@@ -64,6 +64,10 @@
         '비의료 참고용 · 90분 주기와 입면 15분은 평균적인 참고값이며 개인차가 있습니다. 이 도구는 일반 정보용이며 진단·치료 등 의료적 조언이 아닙니다. 수면 문제가 지속되면 전문가와 상담하세요.',
       localNotice:
         '광고·제휴 없음 · 입력값은 서버로 전송되지 않습니다.',
+      moreTools: '다른 무료 도구:',
+      moreToolsAria: '다른 무료 도구',
+      toolTripsplit: '트립스플릿',
+      toolHub: '크롬 확장 허브',
       noscript: '이 계산기는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 켜고 다시 열어 주세요.'
     },
     en: {
@@ -115,6 +119,10 @@
         'Not medical advice · 90-minute cycles and 15 minutes to fall asleep are general averages that vary by person. This tool is for general information only and does not diagnose or treat any condition. If sleep problems continue, talk to a health professional.',
       localNotice:
         'no ads or affiliates · nothing you enter leaves your browser.',
+      moreTools: 'More free tools:',
+      moreToolsAria: 'More free tools',
+      toolTripsplit: 'TripSplit',
+      toolHub: 'Chrome Extension Hub',
       noscript: 'This calculator needs JavaScript. Please enable JavaScript in your browser and reload.'
     }
   };

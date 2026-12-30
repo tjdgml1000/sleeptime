@@ -727,6 +727,31 @@ button {
   opacity: 0.85;
 }
 
+.footer-tools {
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.footer-tools a {
+  color: var(--text-soft);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 2px;
+}
+
+.footer-tools a:hover {
+  color: var(--text);
+  text-decoration-color: currentColor;
+}
+
+.footer-sep {
+  margin: 0 0.45em;
+  opacity: 0.55;
+}
+
 /* ---------- Toast & noscript ------------------------------------------- */
 
 .toast {

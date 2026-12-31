@@ -68,6 +68,7 @@
       moreToolsAria: '다른 무료 도구',
       toolTripsplit: '트립스플릿',
       toolHub: '크롬 확장 허브',
+      toolStore: '생활 도구함 스토어',
       noscript: '이 계산기는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 켜고 다시 열어 주세요.'
     },
     en: {
@@ -123,6 +124,7 @@
       moreToolsAria: 'More free tools',
       toolTripsplit: 'TripSplit',
       toolHub: 'Chrome Extension Hub',
+      toolStore: 'Daily Kit Lab store',
       noscript: 'This calculator needs JavaScript. Please enable JavaScript in your browser and reload.'
     }
   };
